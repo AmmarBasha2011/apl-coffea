@@ -1,20 +1,20 @@
 {
-  "name": "coffea",
-  "package": "coffea",
-  "version": "1.0.0",
-  "title": "مكتبة coffea — مكتبة coffea للغة APL للغة APL",
-  "description": "مكتبة coffea للغة APL. كلمات عربية للغة APL تلف حزمة coffea.",
-  "entry": "coffea_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coffea"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coffea"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coffea"
+ "name": "coffea",
+ "package": "coffea",
+ "version": "1.0.0",
+ "title": "مكتبة coffea للغة APL",
+ "description": "مكتبة coffea للغة APL. كلمات عربية للغة APL تلف حزمة coffea.",
+ "entry": "coffea_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coffea"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coffea"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coffea"
 }
